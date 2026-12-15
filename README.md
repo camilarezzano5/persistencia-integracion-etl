@@ -131,3 +131,25 @@ Las pruebas verificaron la persistencia de los datos y la prevención de duplica
 El proceso completo se ejecuta desde `main.py`, que coordina los módulos de extracción, transformación y carga.
 
 La ejecución repetida mantiene la integridad de los datos mediante la clave primaria y `INSERT OR IGNORE`.
+
+
+## 11. Prueba de ejecución repetida
+
+Para comprobar que el proceso es reproducible, se ejecuta el archivo principal más de una vez:
+
+```bash
+python main.py
+```
+
+En la primera ejecución se insertan 498 registros en la base de datos SQLite.
+
+En la segunda ejecución se detectan los registros existentes y no se insertan duplicados.
+
+Resultados comprobados:
+
+- Primera ejecución: 498 registros insertados.
+- Segunda ejecución: 0 registros nuevos.
+- Total almacenado: 498 registros.
+
+Esta prueba confirma que la estrategia de persistencia evita duplicaciones mediante la clave primaria `id_venta` y la instrucción `INSERT OR IGNORE`.
+
