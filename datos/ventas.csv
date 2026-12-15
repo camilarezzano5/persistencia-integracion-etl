@@ -1,0 +1,504 @@
+id_venta,fecha,id_cliente,producto,cantidad,ciudad,estado,categoria,precio_unitario,importe_total
+1,2025-01-01,52,Monitor,4.0,Buenos Aires,Completada,Tecnología,320000,1280000
+2,2025-01-02,93,Mouse,4.0,Rosario,Completada,Accesorios,18000,72000
+3,2025-01-03,15,Tablet,5.0,Buenos Aires,Completada,Tecnología,420000,2100000
+4,2025-01-04,72,Teclado,2.0,Buenos Aires,Pendiente,Accesorios,35000,70000
+5,2025-01-05,61,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+6,2025-01-06,21,Escritorio,2.0,Buenos Aires,Cancelada,Muebles,175000,350000
+7,2025-01-07,83,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+8,2025-01-08,87,Silla,3.0,Rosario,Pendiente,Muebles,210000,630000
+9,2025-01-09,75,Escritorio,3.0,Córdoba,Pendiente,Muebles,175000,525000
+10,2025-01-10,75,Monitor,3.0,Buenos Aires,Pendiente,Tecnología,320000,960000
+11,2025-01-11,88,Silla,3.0,,Pendiente,Muebles,210000,630000
+12,2025-01-12,100,Auriculares,1.0,Mendoza,Pendiente,Accesorios,55000,55000
+13,2025-01-13,24,Notebook,3.0,Mendoza,Completada,Tecnología,850000,2550000
+14,2025-01-14,3,Escritorio,4.0,Córdoba,Completada,Muebles,175000,700000
+15,2025-01-15,22,Escritorio,4.0,Buenos Aires,Completada,Muebles,175000,700000
+16,2025-01-16,53,Escritorio,1.0,Rosario,Cancelada,Muebles,175000,175000
+17,2025-01-17,2,Monitor,3.0,Rosario,Completada,Tecnología,320000,960000
+18,2025-01-18,88,Silla,3.0,Mendoza,Pendiente,Muebles,210000,630000
+19,2025-01-19,30,Monitor,3.0,Córdoba,Completada,Tecnología,320000,960000
+20,2025-01-20,38,Tablet,5.0,Córdoba,Completada,Tecnología,420000,2100000
+21,2025-01-21,2,Mouse,2.0,Córdoba,Completada,Accesorios,18000,36000
+22,2025-01-22,64,Mouse,5.0,Rosario,Completada,Accesorios,18000,90000
+23,2025-01-23,60,Tablet,2.0,Mendoza,Completada,Tecnología,420000,840000
+24,2025-01-24,21,Silla,3.0,Buenos Aires,Completada,Muebles,210000,630000
+25,2025-01-25,33,Auriculares,3.0,Rosario,Completada,Accesorios,55000,165000
+26,2025-01-26,76,,5.0,Mendoza,Completada,Tecnología,320000,1600000
+27,2025-01-27,58,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+28,2025-01-28,22,Escritorio,2.0,Buenos Aires,Completada,Muebles,175000,350000
+29,2025-01-29,89,Escritorio,4.0,Buenos Aires,Pendiente,Muebles,175000,700000
+30,2025-01-30,49,Silla,2.0,Buenos Aires,Completada,Muebles,210000,420000
+31,2025-01-31,91,Auriculares,5.0,Córdoba,Completada,Accesorios,55000,275000
+32,2025-02-01,59,Mouse,5.0,Buenos Aires,Completada,Accesorios,18000,90000
+33,2025-02-02,42,Mouse,1.0,Mendoza,Completada,Accesorios,18000,18000
+34,2025-02-03,92,Escritorio,5.0,Buenos Aires,Completada,Muebles,175000,875000
+35,2025-02-04,60,Silla,1.0,Mendoza,Completada,Muebles,210000,210000
+36,2025-02-05,80,Monitor,4.0,Rosario,Completada,Tecnología,320000,1280000
+37,2025-02-06,15,Mouse,2.0,Córdoba,Completada,Accesorios,18000,36000
+38,2025-02-07,62,Monitor,2.0,Rosario,Completada,Tecnología,320000,640000
+39,2025-02-08,62,Auriculares,1.0,Rosario,Pendiente,Accesorios,55000,55000
+40,2025-02-09,47,Mouse,2.0,Mendoza,Pendiente,Accesorios,18000,36000
+41,2025-02-10,62,Mouse,,Rosario,Completada,Accesorios,18000,90000
+42,2025-02-11,51,Teclado,3.0,Mendoza,Completada,Accesorios,35000,105000
+43,2025-02-12,55,Mouse,1.0,Buenos Aires,Completada,Accesorios,18000,18000
+44,2025-02-13,64,Tablet,2.0,Buenos Aires,Completada,Tecnología,420000,840000
+45,2025-02-14,3,Notebook,1.0,Mendoza,Cancelada,Tecnología,850000,850000
+46,2025-02-15,51,Tablet,1.0,Buenos Aires,Completada,Tecnología,420000,420000
+47,2025-02-16,7,Silla,3.0,Córdoba,Completada,Muebles,210000,630000
+48,2025-02-17,21,Silla,5.0,Rosario,Completada,Muebles,210000,1050000
+49,2025-02-18,73,Monitor,1.0,Córdoba,Completada,Tecnología,320000,320000
+50,2025-02-19,39,Tablet,2.0,Rosario,Completada,Tecnología,420000,840000
+51,2025-02-20,18,Tablet,4.0,Buenos Aires,Completada,Tecnología,420000,1680000
+52,2025-02-21,4,Tablet,1.0,Córdoba,Completada,Tecnología,420000,420000
+53,2025-02-22,89,Auriculares,1.0,Buenos Aires,Completada,Accesorios,55000,55000
+54,2025-02-23,60,Mouse,3.0,Rosario,Completada,Accesorios,18000,54000
+55,2025-02-24,14,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+56,2025-02-25,9,Monitor,4.0,Mendoza,Completada,Tecnología,320000,1280000
+57,2025-02-26,90,Tablet,2.0,Córdoba,Completada,Tecnología,420000,840000
+58,2025-02-27,53,Tablet,4.0,Buenos Aires,Completada,Tecnología,420000,1680000
+59,2025-02-28,2,Teclado,2.0,Buenos Aires,Completada,Accesorios,35000,70000
+60,2025-03-01,84,Monitor,5.0,Córdoba,Completada,Tecnología,320000,1600000
+61,2025-03-02,92,Tablet,2.0,Mendoza,Completada,Tecnología,420000,840000
+62,2025-03-03,60,Monitor,3.0,Rosario,Pendiente,Tecnología,320000,960000
+63,2025-03-04,71,Mouse,3.0,Córdoba,Completada,Accesorios,18000,54000
+64,2025-03-05,44,Teclado,3.0,Rosario,Completada,Accesorios,35000,105000
+65,2025-03-06,8,Monitor,3.0,Mendoza,Completada,Tecnología,320000,960000
+66,2025-03-07,47,Notebook,4.0,Buenos Aires,Completada,Tecnología,850000,3400000
+67,2025-03-08,35,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+68,2025-03-09,78,Silla,2.0,Córdoba,Completada,Muebles,210000,420000
+69,2025-03-10,81,Teclado,2.0,Buenos Aires,Cancelada,Accesorios,35000,70000
+70,2025-03-11,36,Teclado,3.0,Córdoba,Completada,Accesorios,35000,105000
+71,2025-03-12,50,Silla,3.0,Córdoba,Completada,Muebles,210000,630000
+72,2025-03-13,4,Monitor,1.0,Mendoza,Completada,Tecnología,320000,320000
+73,2025-03-14,2,Teclado,5.0,Córdoba,Pendiente,Accesorios,35000,175000
+74,2025-03-15,6,Notebook,4.0,Mendoza,Completada,Tecnología,850000,3400000
+75,2025-03-16,54,Notebook,2.0,Buenos Aires,Pendiente,Tecnología,850000,1700000
+76,2025-03-17,4,Tablet,1.0,Mendoza,Completada,Tecnología,420000,420000
+77,2025-03-18,54,Mouse,1.0,Buenos Aires,Pendiente,Accesorios,18000,18000
+78,2025-03-19,93,Teclado,2.0,Mendoza,Completada,Accesorios,35000,70000
+79,2025-03-20,63,Monitor,4.0,Rosario,Pendiente,Tecnología,320000,1280000
+80,2025-03-21,18,Silla,1.0,Rosario,Completada,Muebles,210000,210000
+81,2025-03-22,90,Silla,1.0,Córdoba,Pendiente,Muebles,210000,210000
+82,2025-03-23,44,Monitor,5.0,Mendoza,Completada,Tecnología,320000,1600000
+83,2025-03-24,34,Auriculares,4.0,Mendoza,Completada,Accesorios,55000,220000
+84,2025-03-25,74,Escritorio,1.0,Buenos Aires,Completada,Muebles,175000,175000
+85,2025-03-26,62,Mouse,4.0,Córdoba,Completada,Accesorios,18000,72000
+86,2025-03-27,100,Silla,2.0,Mendoza,Completada,Muebles,210000,420000
+87,2025-03-28,14,Teclado,3.0,Córdoba,Completada,Accesorios,35000,105000
+88,2025-03-29,95,Mouse,1.0,Rosario,Completada,Accesorios,18000,18000
+89,2025-03-30,48,Teclado,5.0,Mendoza,Completada,Accesorios,35000,175000
+90,2025-03-31,15,Auriculares,2.0,Mendoza,Pendiente,Accesorios,55000,110000
+91,2025-04-01,72,Notebook,4.0,Córdoba,Completada,Tecnología,850000,3400000
+92,2025-04-02,78,Mouse,2.0,Mendoza,Cancelada,Accesorios,18000,36000
+93,2025-04-03,87,Tablet,1.0,Córdoba,Completada,Tecnología,420000,420000
+94,2025-04-04,62,Silla,4.0,Mendoza,Completada,Muebles,210000,840000
+95,2025-04-05,40,Mouse,3.0,Buenos Aires,Pendiente,Accesorios,18000,54000
+96,2025-04-06,85,Mouse,2.0,Córdoba,Completada,Accesorios,18000,36000
+97,2025-04-07,80,Mouse,1.0,Mendoza,Completada,Accesorios,18000,18000
+98,2025-04-08,82,Escritorio,5.0,Rosario,Completada,Muebles,175000,875000
+99,2025-04-09,53,Mouse,4.0,Mendoza,Completada,Accesorios,18000,72000
+100,2025-04-10,24,Teclado,2.0,Rosario,Completada,Accesorios,35000,70000
+101,2025-04-11,26,Notebook,2.0,Rosario,Cancelada,Tecnología,850000,1700000
+102,2025-04-12,89,Auriculares,3.0,Buenos Aires,Cancelada,Accesorios,55000,165000
+103,2025-04-13,60,Monitor,3.0,Córdoba,Completada,Tecnología,320000,960000
+104,2025-04-14,41,Mouse,5.0,Mendoza,Completada,Accesorios,18000,90000
+105,2025-04-15,29,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+106,2025-04-16,15,Mouse,1.0,Mendoza,Completada,Accesorios,18000,18000
+107,2025-04-17,45,Silla,1.0,Rosario,Completada,Muebles,210000,210000
+108,2025-04-18,65,Teclado,5.0,Córdoba,Completada,Accesorios,35000,175000
+109,2025-04-19,89,Silla,5.0,Mendoza,Completada,Muebles,210000,1050000
+110,2025-04-20,71,Tablet,4.0,Mendoza,Pendiente,Tecnología,420000,1680000
+111,2025-04-21,9,Monitor,3.0,Rosario,Completada,Tecnología,320000,960000
+112,2025-04-22,88,Notebook,1.0,Mendoza,Completada,Tecnología,850000,850000
+113,2025-04-23,1,Silla,3.0,Mendoza,Completada,Muebles,210000,630000
+114,2025-04-24,8,Silla,3.0,Rosario,Completada,Muebles,210000,630000
+115,2025-04-25,88,Notebook,5.0,Buenos Aires,Completada,Tecnología,850000,4250000
+116,2025-04-26,63,Monitor,4.0,Rosario,Cancelada,Tecnología,320000,1280000
+117,2025-04-27,11,Mouse,2.0,Buenos Aires,Completada,Accesorios,18000,36000
+118,2025-04-28,81,Silla,4.0,Córdoba,Pendiente,Muebles,210000,840000
+119,2025-04-29,8,Notebook,4.0,Buenos Aires,Completada,Tecnología,850000,3400000
+120,2025-04-30,35,Tablet,3.0,Buenos Aires,Completada,Tecnología,420000,1260000
+121,2025-05-01,35,Tablet,4.0,Córdoba,Completada,Tecnología,420000,1680000
+122,2025-05-02,33,Teclado,1.0,Buenos Aires,Completada,Accesorios,35000,35000
+123,2025-05-03,5,Notebook,3.0,Rosario,Pendiente,Tecnología,850000,2550000
+124,2025-05-04,41,Teclado,1.0,Buenos Aires,Cancelada,Accesorios,35000,35000
+125,2025-05-05,28,Tablet,2.0,Córdoba,Completada,Tecnología,420000,840000
+126,2025-05-06,7,Monitor,3.0,Rosario,Completada,Tecnología,320000,960000
+127,2025-05-07,73,Mouse,2.0,Córdoba,Completada,Accesorios,18000,36000
+128,2025-05-08,72,Notebook,3.0,Córdoba,Cancelada,Tecnología,850000,2550000
+129,2025-05-09,12,Auriculares,5.0,Mendoza,Completada,Accesorios,55000,275000
+130,2025-05-10,34,Tablet,4.0,Mendoza,Completada,Tecnología,420000,1680000
+131,2025-05-11,33,Tablet,5.0,Córdoba,Completada,Tecnología,420000,2100000
+132,2025-05-12,48,Auriculares,2.0,Córdoba,Completada,Accesorios,55000,110000
+133,2025-05-13,23,Escritorio,4.0,Córdoba,Completada,Muebles,175000,700000
+134,2025-05-14,62,Tablet,3.0,Mendoza,Completada,Tecnología,420000,1260000
+135,2025-05-15,88,Silla,4.0,Mendoza,Cancelada,Muebles,210000,840000
+136,2025-05-16,37,Monitor,1.0,Buenos Aires,Completada,Tecnología,320000,320000
+137,2025-05-17,99,Notebook,4.0,Buenos Aires,Completada,Tecnología,850000,3400000
+138,2025-05-18,44,Auriculares,1.0,Córdoba,Cancelada,Accesorios,55000,55000
+139,2025-05-19,86,Silla,4.0,Rosario,Completada,Muebles,210000,840000
+140,2025-05-20,91,Auriculares,1.0,Rosario,Pendiente,Accesorios,55000,55000
+141,2025-05-21,35,Notebook,2.0,Mendoza,Completada,Tecnología,850000,1700000
+142,2025-05-22,65,Teclado,5.0,Mendoza,Completada,Accesorios,35000,175000
+143,2025-05-23,99,Notebook,3.0,Mendoza,Pendiente,Tecnología,850000,2550000
+144,2025-05-24,47,Escritorio,4.0,Córdoba,Completada,Muebles,175000,700000
+145,2025-05-25,78,Notebook,5.0,Rosario,Completada,Tecnología,850000,4250000
+146,2025-05-26,3,Notebook,3.0,Buenos Aires,Completada,Tecnología,850000,2550000
+147,2025-05-27,1,Escritorio,3.0,Córdoba,Completada,Muebles,175000,525000
+148,2025-05-28,5,Monitor,1.0,Buenos Aires,Completada,Tecnología,320000,320000
+149,2025-05-29,90,Tablet,2.0,Buenos Aires,Completada,Tecnología,420000,840000
+150,2025-05-30,14,Notebook,2.0,Córdoba,Cancelada,Tecnología,850000,1700000
+151,2025-05-31,27,Escritorio,5.0,Buenos Aires,Completada,Muebles,175000,875000
+152,2025-06-01,9,Silla,2.0,Rosario,Completada,Muebles,210000,420000
+153,2025-06-02,79,Teclado,4.0,Buenos Aires,Completada,Accesorios,35000,140000
+154,2025-06-03,15,Teclado,2.0,Rosario,Pendiente,Accesorios,35000,70000
+155,2025-06-04,90,Notebook,5.0,Rosario,Completada,Tecnología,850000,4250000
+156,2025-06-05,42,Monitor,2.0,Rosario,Cancelada,Tecnología,320000,640000
+157,2025-06-06,77,Monitor,4.0,Mendoza,Completada,Tecnología,320000,1280000
+158,2025-06-07,51,Silla,1.0,Buenos Aires,Completada,Muebles,210000,210000
+159,2025-06-08,63,Notebook,5.0,Córdoba,Completada,Tecnología,850000,4250000
+160,2025-06-09,96,Teclado,1.0,Córdoba,Completada,Accesorios,35000,35000
+161,2025-06-10,52,Monitor,1.0,Buenos Aires,Completada,Tecnología,320000,320000
+162,2025-06-11,96,Notebook,1.0,Mendoza,Completada,Tecnología,850000,850000
+163,2025-06-12,4,Auriculares,3.0,Mendoza,Pendiente,Accesorios,55000,165000
+164,2025-06-13,94,Monitor,3.0,Rosario,Completada,Tecnología,320000,960000
+165,2025-06-14,23,Escritorio,1.0,Buenos Aires,Completada,Muebles,175000,175000
+166,2025-06-15,15,Auriculares,5.0,Buenos Aires,Completada,Accesorios,55000,275000
+167,2025-06-16,43,Tablet,4.0,Córdoba,Completada,Tecnología,420000,1680000
+168,2025-06-17,29,Monitor,4.0,Buenos Aires,Completada,Tecnología,320000,1280000
+169,2025-06-18,36,Teclado,2.0,Mendoza,Completada,Accesorios,35000,70000
+170,2025-06-19,13,Mouse,5.0,Buenos Aires,Completada,Accesorios,18000,90000
+171,2025-06-20,32,Auriculares,3.0,Córdoba,Completada,Accesorios,55000,165000
+172,2025-06-21,71,Tablet,1.0,Rosario,Completada,Tecnología,420000,420000
+173,2025-06-22,59,Silla,2.0,Córdoba,Completada,Muebles,210000,420000
+174,2025-06-23,86,Silla,4.0,Córdoba,Pendiente,Muebles,210000,840000
+175,2025-06-24,28,Teclado,3.0,Rosario,Pendiente,Accesorios,35000,105000
+176,2025-06-25,66,Monitor,3.0,Córdoba,Completada,Tecnología,320000,960000
+177,2025-06-26,42,Notebook,1.0,Córdoba,Pendiente,Tecnología,850000,850000
+178,2025-06-27,45,Monitor,4.0,Buenos Aires,Completada,Tecnología,320000,1280000
+179,2025-06-28,62,Teclado,5.0,Buenos Aires,Completada,Accesorios,35000,175000
+180,2025-06-29,57,Silla,3.0,Rosario,Completada,Muebles,210000,630000
+181,2025-06-30,6,Monitor,1.0,Buenos Aires,Completada,Tecnología,320000,320000
+182,2025-07-01,28,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+183,2025-07-02,28,Auriculares,4.0,Córdoba,Cancelada,Accesorios,55000,220000
+184,2025-07-03,44,Tablet,3.0,Mendoza,Completada,Tecnología,420000,1260000
+185,2025-07-04,84,Notebook,5.0,Buenos Aires,Completada,Tecnología,850000,4250000
+186,2025-07-05,30,Auriculares,5.0,Mendoza,Completada,Accesorios,55000,275000
+187,2025-07-06,62,Silla,5.0,Buenos Aires,Cancelada,Muebles,210000,1050000
+188,2025-07-07,75,Silla,3.0,Buenos Aires,Completada,Muebles,210000,630000
+189,2025-07-08,92,Mouse,3.0,Rosario,Completada,Accesorios,18000,54000
+190,2025-07-09,89,Mouse,2.0,Rosario,Completada,Accesorios,18000,36000
+191,2025-07-10,62,Auriculares,4.0,Rosario,Completada,Accesorios,55000,220000
+192,2025-07-11,97,Escritorio,1.0,Mendoza,Cancelada,Muebles,175000,175000
+193,2025-07-12,1,Auriculares,5.0,Córdoba,Cancelada,Accesorios,55000,275000
+194,2025-07-13,27,Mouse,2.0,Buenos Aires,Completada,Accesorios,18000,36000
+195,2025-07-14,62,Silla,1.0,Buenos Aires,Cancelada,Muebles,210000,210000
+196,2025-07-15,77,Teclado,2.0,Buenos Aires,Completada,Accesorios,35000,70000
+197,2025-07-16,3,Auriculares,3.0,Mendoza,Pendiente,Accesorios,55000,165000
+198,2025-07-17,70,Silla,5.0,Rosario,Completada,Muebles,210000,1050000
+199,2025-07-18,72,Teclado,1.0,Córdoba,Completada,Accesorios,35000,35000
+200,2025-07-19,27,Teclado,1.0,Mendoza,Completada,Accesorios,35000,35000
+201,2025-07-20,9,Mouse,1.0,Rosario,Completada,Accesorios,18000,18000
+202,2025-07-21,62,Auriculares,1.0,Mendoza,Completada,Accesorios,55000,55000
+203,2025-07-22,37,Monitor,1.0,Córdoba,Completada,Tecnología,320000,320000
+204,2025-07-23,97,Notebook,2.0,Rosario,Completada,Tecnología,850000,1700000
+205,2025-07-24,51,Mouse,5.0,Mendoza,Completada,Accesorios,18000,90000
+206,2025-07-25,44,Mouse,3.0,Córdoba,Completada,Accesorios,18000,54000
+207,2025-07-26,24,Monitor,3.0,Buenos Aires,Completada,Tecnología,320000,960000
+208,2025-07-27,79,Notebook,3.0,Córdoba,Cancelada,Tecnología,850000,2550000
+209,2025-07-28,59,Silla,3.0,Buenos Aires,Completada,Muebles,210000,630000
+210,2025-07-29,32,Escritorio,2.0,Mendoza,Completada,Muebles,175000,350000
+211,2025-07-30,96,Auriculares,4.0,Rosario,Completada,Accesorios,55000,220000
+212,2025-07-31,88,Escritorio,5.0,Rosario,Pendiente,Muebles,175000,875000
+213,2025-08-01,52,Silla,1.0,Mendoza,Completada,Muebles,210000,210000
+214,2025-08-02,62,Tablet,4.0,Rosario,Completada,Tecnología,420000,1680000
+215,2025-08-03,58,Mouse,3.0,Rosario,Pendiente,Accesorios,18000,54000
+216,2025-08-04,52,Notebook,4.0,Buenos Aires,Cancelada,Tecnología,850000,3400000
+217,2025-08-05,12,Mouse,5.0,Mendoza,Completada,Accesorios,18000,90000
+218,2025-08-06,39,Teclado,1.0,Córdoba,Completada,Accesorios,35000,35000
+219,2025-08-07,2,Mouse,1.0,Buenos Aires,Completada,Accesorios,18000,18000
+220,2025-08-08,3,Mouse,5.0,Mendoza,Pendiente,Accesorios,18000,90000
+221,2025-08-09,56,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+222,2025-08-10,81,Silla,3.0,Córdoba,Completada,Muebles,210000,630000
+223,2025-08-11,59,Silla,1.0,Córdoba,Cancelada,Muebles,210000,210000
+224,2025-08-12,2,Escritorio,4.0,Mendoza,Completada,Muebles,175000,700000
+225,2025-08-13,2,Teclado,2.0,Córdoba,Completada,Accesorios,35000,70000
+226,2025-08-14,92,Tablet,2.0,Buenos Aires,Completada,Tecnología,420000,840000
+227,2025-08-15,54,Tablet,5.0,Córdoba,Completada,Tecnología,420000,2100000
+228,2025-08-16,87,Silla,3.0,Buenos Aires,Completada,Muebles,210000,630000
+229,2025-08-17,96,Notebook,2.0,Buenos Aires,Completada,Tecnología,850000,1700000
+230,2025-08-18,97,Escritorio,1.0,Córdoba,Completada,Muebles,175000,175000
+231,2025-08-19,1,Monitor,5.0,Mendoza,Completada,Tecnología,320000,1600000
+232,2025-08-20,19,Notebook,4.0,Rosario,Cancelada,Tecnología,850000,3400000
+233,2025-08-21,2,Auriculares,5.0,Córdoba,Completada,Accesorios,55000,275000
+234,2025-08-22,53,Auriculares,4.0,Buenos Aires,Cancelada,Accesorios,55000,220000
+235,2025-08-23,44,Notebook,5.0,Buenos Aires,Completada,Tecnología,850000,4250000
+236,2025-08-24,90,Silla,5.0,Córdoba,Pendiente,Muebles,210000,1050000
+237,2025-08-25,32,Monitor,5.0,Mendoza,Pendiente,Tecnología,320000,1600000
+238,2025-08-26,70,Monitor,4.0,Mendoza,Completada,Tecnología,320000,1280000
+239,2025-08-27,32,Escritorio,4.0,Buenos Aires,Completada,Muebles,175000,700000
+240,2025-08-28,68,Monitor,5.0,Buenos Aires,Pendiente,Tecnología,320000,1600000
+241,2025-08-29,55,Auriculares,2.0,Mendoza,Completada,Accesorios,55000,110000
+242,2025-08-30,75,Teclado,3.0,Rosario,Completada,Accesorios,35000,105000
+243,2025-08-31,56,Silla,3.0,Córdoba,Completada,Muebles,210000,630000
+244,2025-09-01,17,Monitor,3.0,Buenos Aires,Pendiente,Tecnología,320000,960000
+245,2025-09-02,38,Escritorio,4.0,Buenos Aires,Pendiente,Muebles,175000,700000
+246,2025-09-03,24,Auriculares,4.0,Mendoza,Pendiente,Accesorios,55000,220000
+247,2025-09-04,69,Teclado,2.0,Córdoba,Completada,Accesorios,35000,70000
+248,2025-09-05,98,Mouse,3.0,Mendoza,Pendiente,Accesorios,18000,54000
+249,2025-09-06,70,Mouse,3.0,Córdoba,Completada,Accesorios,18000,54000
+250,2025-09-07,86,Teclado,5.0,Córdoba,Completada,Accesorios,35000,175000
+251,2025-09-08,11,Auriculares,4.0,Córdoba,Completada,Accesorios,55000,220000
+252,2025-09-09,16,Escritorio,3.0,Buenos Aires,Completada,Muebles,175000,525000
+253,2025-09-10,97,Teclado,2.0,Rosario,Completada,Accesorios,35000,70000
+254,2025-09-11,73,Silla,2.0,Mendoza,Completada,Muebles,210000,420000
+255,2025-09-12,59,Silla,3.0,Rosario,Completada,Muebles,210000,630000
+256,2025-09-13,70,Mouse,4.0,Mendoza,Completada,Accesorios,18000,72000
+257,2025-09-14,80,Monitor,2.0,Córdoba,Completada,Tecnología,320000,640000
+258,2025-09-15,93,Escritorio,5.0,Buenos Aires,Completada,Muebles,175000,875000
+259,2025-09-16,3,Mouse,2.0,Rosario,Completada,Accesorios,18000,36000
+260,2025-09-17,20,Monitor,1.0,Buenos Aires,Completada,Tecnología,320000,320000
+261,2025-09-18,59,Monitor,1.0,Mendoza,Completada,Tecnología,320000,320000
+262,2025-09-19,36,Tablet,4.0,Buenos Aires,Completada,Tecnología,420000,1680000
+263,2025-09-20,19,Silla,3.0,Buenos Aires,Completada,Muebles,210000,630000
+264,2025-09-21,90,Auriculares,4.0,Rosario,Completada,Accesorios,55000,220000
+265,2025-09-22,67,Notebook,4.0,Córdoba,Completada,Tecnología,850000,3400000
+266,2025-09-23,19,Auriculares,4.0,Buenos Aires,Completada,Accesorios,55000,220000
+267,2025-09-24,20,Notebook,4.0,Córdoba,Pendiente,Tecnología,850000,3400000
+268,2025-09-25,96,Teclado,5.0,Mendoza,Completada,Accesorios,35000,175000
+269,2025-09-26,71,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+270,2025-09-27,52,Monitor,2.0,Rosario,Completada,Tecnología,320000,640000
+271,2025-09-28,33,Escritorio,1.0,Mendoza,Completada,Muebles,175000,175000
+272,2025-09-29,40,Notebook,4.0,Mendoza,Completada,Tecnología,850000,3400000
+273,2025-09-30,39,Auriculares,2.0,Rosario,Completada,Accesorios,55000,110000
+274,2025-10-01,82,Monitor,1.0,Buenos Aires,Completada,Tecnología,320000,320000
+275,2025-10-02,1,Notebook,3.0,Buenos Aires,Completada,Tecnología,850000,2550000
+276,2025-10-03,11,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+277,2025-10-04,92,Tablet,1.0,Buenos Aires,Pendiente,Tecnología,420000,420000
+278,2025-10-05,57,Notebook,3.0,Córdoba,Pendiente,Tecnología,850000,2550000
+279,2025-10-06,89,Escritorio,1.0,Rosario,Completada,Muebles,175000,175000
+280,2025-10-07,50,Silla,5.0,Córdoba,Cancelada,Muebles,210000,1050000
+281,2025-10-08,23,Escritorio,5.0,Buenos Aires,Completada,Muebles,175000,875000
+282,2025-10-09,31,Mouse,2.0,Mendoza,Completada,Accesorios,18000,36000
+283,2025-10-10,94,Monitor,4.0,Rosario,Completada,Tecnología,320000,1280000
+284,2025-10-11,42,Silla,1.0,Buenos Aires,Completada,Muebles,210000,210000
+285,2025-10-12,99,Tablet,1.0,Buenos Aires,Pendiente,Tecnología,420000,420000
+286,2025-10-13,7,Silla,3.0,Mendoza,Completada,Muebles,210000,630000
+287,2025-10-14,16,Silla,5.0,Mendoza,Cancelada,Muebles,210000,1050000
+288,2025-10-15,90,Auriculares,1.0,Córdoba,Completada,Accesorios,55000,55000
+289,2025-10-16,60,Silla,5.0,Rosario,Cancelada,Muebles,210000,1050000
+290,2025-10-17,2,Tablet,1.0,Rosario,Completada,Tecnología,420000,420000
+291,2025-10-18,1,Escritorio,2.0,Mendoza,Completada,Muebles,175000,350000
+292,2025-10-19,48,Silla,4.0,Córdoba,Completada,Muebles,210000,840000
+293,2025-10-20,12,Teclado,1.0,Rosario,Completada,Accesorios,35000,35000
+294,2025-10-21,69,Monitor,5.0,Mendoza,Completada,Tecnología,320000,1600000
+295,2025-10-22,37,Silla,2.0,Buenos Aires,Completada,Muebles,210000,420000
+296,2025-10-23,32,Monitor,1.0,Rosario,Pendiente,Tecnología,320000,320000
+297,2025-10-24,9,Teclado,3.0,Córdoba,Completada,Accesorios,35000,105000
+298,2025-10-25,99,Teclado,4.0,Córdoba,Completada,Accesorios,35000,140000
+299,2025-10-26,19,Monitor,1.0,Córdoba,Completada,Tecnología,320000,320000
+300,2025-10-27,48,Notebook,2.0,Buenos Aires,Completada,Tecnología,850000,1700000
+301,2025-10-28,80,Mouse,3.0,Rosario,Completada,Accesorios,18000,54000
+302,2025-10-29,3,Auriculares,2.0,Rosario,Completada,Accesorios,55000,110000
+303,2025-10-30,20,Notebook,2.0,Buenos Aires,Completada,Tecnología,850000,1700000
+304,2025-10-31,24,Notebook,3.0,Rosario,Completada,Tecnología,850000,2550000
+305,2025-11-01,54,Escritorio,2.0,Buenos Aires,Completada,Muebles,175000,350000
+306,2025-11-02,33,Auriculares,3.0,Buenos Aires,Completada,Accesorios,55000,165000
+307,2025-11-03,24,Auriculares,1.0,Buenos Aires,Completada,Accesorios,55000,55000
+308,2025-11-04,75,Notebook,3.0,Córdoba,Completada,Tecnología,850000,2550000
+309,2025-11-05,72,Silla,3.0,Rosario,Completada,Muebles,210000,630000
+310,2025-11-06,36,Escritorio,4.0,Buenos Aires,Completada,Muebles,175000,700000
+311,2025-11-07,38,Escritorio,3.0,Rosario,Completada,Muebles,175000,525000
+312,2025-11-08,84,Teclado,3.0,Córdoba,Cancelada,Accesorios,35000,105000
+313,2025-11-09,99,Tablet,1.0,Buenos Aires,Completada,Tecnología,420000,420000
+314,2025-11-10,89,Auriculares,4.0,Mendoza,Pendiente,Accesorios,55000,220000
+315,2025-11-11,99,Notebook,5.0,Córdoba,Completada,Tecnología,850000,4250000
+316,2025-11-12,25,Teclado,1.0,Mendoza,Completada,Accesorios,35000,35000
+317,2025-11-13,93,Monitor,1.0,Rosario,Completada,Tecnología,320000,320000
+318,2025-11-14,18,Mouse,5.0,Rosario,Cancelada,Accesorios,18000,90000
+319,2025-11-15,82,Tablet,3.0,Córdoba,Completada,Tecnología,420000,1260000
+320,2025-11-16,66,Tablet,2.0,Rosario,Pendiente,Tecnología,420000,840000
+321,2025-11-17,54,Tablet,4.0,Mendoza,Pendiente,Tecnología,420000,1680000
+322,2025-11-18,35,Escritorio,2.0,Buenos Aires,Completada,Muebles,175000,350000
+323,2025-11-19,80,Monitor,5.0,Buenos Aires,Completada,Tecnología,320000,1600000
+324,2025-11-20,61,Tablet,1.0,Buenos Aires,Completada,Tecnología,420000,420000
+325,2025-11-21,41,Monitor,1.0,Córdoba,Completada,Tecnología,320000,320000
+326,2025-11-22,100,Silla,4.0,Rosario,Pendiente,Muebles,210000,840000
+327,2025-11-23,33,Tablet,1.0,Mendoza,Cancelada,Tecnología,420000,420000
+328,2025-11-24,68,Mouse,1.0,Rosario,Completada,Accesorios,18000,18000
+329,2025-11-25,33,Monitor,4.0,Rosario,Completada,Tecnología,320000,1280000
+330,2025-11-26,14,Monitor,4.0,Rosario,Pendiente,Tecnología,320000,1280000
+331,2025-11-27,21,Mouse,5.0,Buenos Aires,Completada,Accesorios,18000,90000
+332,2025-11-28,48,Tablet,1.0,Mendoza,Pendiente,Tecnología,420000,420000
+333,2025-11-29,20,Mouse,1.0,Mendoza,Completada,Accesorios,18000,18000
+334,2025-11-30,8,Monitor,5.0,Rosario,Completada,Tecnología,320000,1600000
+335,2025-12-01,7,Mouse,3.0,Buenos Aires,Completada,Accesorios,18000,54000
+336,2025-12-02,67,Monitor,3.0,Buenos Aires,Completada,Tecnología,320000,960000
+337,2025-12-03,17,Monitor,3.0,Mendoza,Completada,Tecnología,320000,960000
+338,2025-12-04,33,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+339,2025-12-05,48,Notebook,1.0,Buenos Aires,Completada,Tecnología,850000,850000
+340,2025-12-06,76,Monitor,5.0,Buenos Aires,Completada,Tecnología,320000,1600000
+341,2025-12-07,59,Tablet,5.0,Córdoba,Pendiente,Tecnología,420000,2100000
+342,2025-12-08,86,Teclado,3.0,Rosario,Completada,Accesorios,35000,105000
+343,2025-12-09,22,Escritorio,2.0,Mendoza,Completada,Muebles,175000,350000
+344,2025-12-10,30,Auriculares,1.0,Mendoza,Completada,Accesorios,55000,55000
+345,2025-12-11,38,Notebook,3.0,Córdoba,Completada,Tecnología,850000,2550000
+346,2025-12-12,51,Notebook,2.0,Rosario,Completada,Tecnología,850000,1700000
+347,2025-12-13,54,Notebook,2.0,Mendoza,Completada,Tecnología,850000,1700000
+348,2025-12-14,8,Silla,4.0,Buenos Aires,Completada,Muebles,210000,840000
+349,2025-12-15,27,Monitor,1.0,Mendoza,Completada,Tecnología,320000,320000
+350,2025-12-16,27,Silla,2.0,Buenos Aires,Completada,Muebles,210000,420000
+351,2025-12-17,98,Monitor,3.0,Córdoba,Completada,Tecnología,320000,960000
+352,2025-12-18,21,Tablet,4.0,Buenos Aires,Cancelada,Tecnología,420000,1680000
+353,2025-12-19,30,Silla,1.0,Mendoza,Completada,Muebles,210000,210000
+354,2025-12-20,97,Silla,5.0,Mendoza,Completada,Muebles,210000,1050000
+355,2025-12-21,28,Escritorio,3.0,Mendoza,Completada,Muebles,175000,525000
+356,2025-12-22,64,Teclado,2.0,Córdoba,Completada,Accesorios,35000,70000
+357,2025-12-23,97,Silla,2.0,Córdoba,Completada,Muebles,210000,420000
+358,2025-12-24,69,Escritorio,3.0,Rosario,Completada,Muebles,175000,525000
+359,2025-12-25,61,Mouse,2.0,Mendoza,Cancelada,Accesorios,18000,36000
+360,2025-12-26,48,Teclado,4.0,Buenos Aires,Completada,Accesorios,35000,140000
+361,2025-12-27,19,Tablet,1.0,Córdoba,Completada,Tecnología,420000,420000
+362,2025-12-28,4,Silla,4.0,Mendoza,Completada,Muebles,210000,840000
+363,2025-12-29,35,Auriculares,2.0,Mendoza,Completada,Accesorios,55000,110000
+364,2025-12-30,64,Notebook,5.0,Córdoba,Completada,Tecnología,850000,4250000
+365,2025-12-31,49,Mouse,1.0,Rosario,Completada,Accesorios,18000,18000
+366,2026-01-01,17,Mouse,1.0,Córdoba,Completada,Accesorios,18000,18000
+367,2026-01-02,44,Tablet,3.0,Córdoba,Pendiente,Tecnología,420000,1260000
+368,2026-01-03,92,Escritorio,3.0,Buenos Aires,Completada,Muebles,175000,525000
+369,2026-01-04,30,Mouse,5.0,Buenos Aires,Completada,Accesorios,18000,90000
+370,2026-01-05,93,Teclado,1.0,Rosario,Completada,Accesorios,35000,35000
+371,2026-01-06,46,Silla,5.0,Mendoza,Completada,Muebles,210000,1050000
+372,2026-01-07,6,Silla,3.0,Córdoba,Completada,Muebles,210000,630000
+373,2026-01-08,99,Auriculares,3.0,Rosario,Completada,Accesorios,55000,165000
+374,2026-01-09,37,Tablet,1.0,Buenos Aires,Completada,Tecnología,420000,420000
+375,2026-01-10,24,Notebook,4.0,Córdoba,Pendiente,Tecnología,850000,3400000
+376,2026-01-11,93,Escritorio,2.0,Mendoza,Completada,Muebles,175000,350000
+377,2026-01-12,46,Notebook,3.0,Buenos Aires,Completada,Tecnología,850000,2550000
+378,2026-01-13,53,Mouse,3.0,Buenos Aires,Pendiente,Accesorios,18000,54000
+379,2026-01-14,95,Tablet,4.0,Buenos Aires,Completada,Tecnología,420000,1680000
+380,2026-01-15,99,Auriculares,4.0,Rosario,Completada,Accesorios,55000,220000
+381,2026-01-16,60,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+382,2026-01-17,97,Teclado,5.0,Córdoba,Completada,Accesorios,35000,175000
+383,2026-01-18,63,Silla,2.0,Rosario,Completada,Muebles,210000,420000
+384,2026-01-19,85,Mouse,2.0,Rosario,Cancelada,Accesorios,18000,36000
+385,2026-01-20,32,Auriculares,1.0,Rosario,Completada,Accesorios,55000,55000
+386,2026-01-21,87,Notebook,5.0,Buenos Aires,Completada,Tecnología,850000,4250000
+387,2026-01-22,33,Escritorio,3.0,Mendoza,Completada,Muebles,175000,525000
+388,2026-01-23,67,Teclado,5.0,Rosario,Completada,Accesorios,35000,175000
+389,2026-01-24,18,Teclado,3.0,Córdoba,Completada,Accesorios,35000,105000
+390,2026-01-25,25,Notebook,4.0,Mendoza,Completada,Tecnología,850000,3400000
+391,2026-01-26,95,Silla,5.0,Córdoba,Cancelada,Muebles,210000,1050000
+392,2026-01-27,54,Notebook,4.0,Mendoza,Completada,Tecnología,850000,3400000
+393,2026-01-28,58,Mouse,2.0,Córdoba,Completada,Accesorios,18000,36000
+394,2026-01-29,67,Notebook,2.0,Buenos Aires,Completada,Tecnología,850000,1700000
+395,2026-01-30,46,Teclado,1.0,Rosario,Completada,Accesorios,35000,35000
+396,2026-01-31,24,Auriculares,5.0,Córdoba,Completada,Accesorios,55000,275000
+397,2026-02-01,32,Notebook,4.0,Mendoza,Completada,Tecnología,850000,3400000
+398,2026-02-02,47,Silla,3.0,Rosario,Pendiente,Muebles,210000,630000
+399,2026-02-03,86,Tablet,2.0,Rosario,Completada,Tecnología,420000,840000
+400,2026-02-04,23,Auriculares,2.0,Mendoza,Completada,Accesorios,55000,110000
+401,2026-02-05,66,Escritorio,3.0,Córdoba,Pendiente,Muebles,175000,525000
+402,2026-02-06,27,Monitor,4.0,Buenos Aires,Cancelada,Tecnología,320000,1280000
+403,2026-02-07,2,Notebook,4.0,Buenos Aires,Completada,Tecnología,850000,3400000
+404,2026-02-08,90,Silla,5.0,Córdoba,Completada,Muebles,210000,1050000
+405,2026-02-09,17,Auriculares,5.0,Rosario,Completada,Accesorios,55000,275000
+406,2026-02-10,33,Silla,1.0,Rosario,Cancelada,Muebles,210000,210000
+407,2026-02-11,9,Escritorio,2.0,Rosario,Cancelada,Muebles,175000,350000
+408,2026-02-12,43,Teclado,5.0,Rosario,Completada,Accesorios,35000,175000
+409,2026-02-13,48,Silla,4.0,Córdoba,Pendiente,Muebles,210000,840000
+410,2026-02-14,39,Auriculares,3.0,Rosario,Completada,Accesorios,55000,165000
+411,2026-02-15,93,Silla,4.0,Mendoza,Completada,Muebles,210000,840000
+412,2026-02-16,42,Silla,2.0,Rosario,Completada,Muebles,210000,420000
+413,2026-02-17,26,Silla,4.0,Buenos Aires,Pendiente,Muebles,210000,840000
+414,2026-02-18,99,Mouse,1.0,Rosario,Completada,Accesorios,18000,18000
+415,2026-02-19,50,Mouse,2.0,Córdoba,Pendiente,Accesorios,18000,36000
+416,2026-02-20,25,Teclado,3.0,Buenos Aires,Pendiente,Accesorios,35000,105000
+417,2026-02-21,24,Notebook,1.0,Córdoba,Completada,Tecnología,850000,850000
+418,2026-02-22,13,Silla,2.0,Córdoba,Completada,Muebles,210000,420000
+419,2026-02-23,60,Escritorio,3.0,Buenos Aires,Completada,Muebles,175000,525000
+420,2026-02-24,7,Notebook,1.0,Córdoba,Completada,Tecnología,850000,850000
+421,2026-02-25,57,Escritorio,1.0,Córdoba,Completada,Muebles,175000,175000
+422,2026-02-26,36,Notebook,2.0,Rosario,Completada,Tecnología,850000,1700000
+423,2026-02-27,45,Teclado,5.0,Mendoza,Cancelada,Accesorios,35000,175000
+424,2026-02-28,20,Silla,1.0,Córdoba,Completada,Muebles,210000,210000
+425,2026-03-01,65,Silla,1.0,Córdoba,Completada,Muebles,210000,210000
+426,2026-03-02,8,Monitor,3.0,Córdoba,Completada,Tecnología,320000,960000
+427,2026-03-03,16,Escritorio,4.0,Rosario,Completada,Muebles,175000,700000
+428,2026-03-04,14,Notebook,2.0,Mendoza,Completada,Tecnología,850000,1700000
+429,2026-03-05,76,Notebook,2.0,Buenos Aires,Completada,Tecnología,850000,1700000
+430,2026-03-06,87,Tablet,5.0,Rosario,Cancelada,Tecnología,420000,2100000
+431,2026-03-07,15,Tablet,5.0,Rosario,Completada,Tecnología,420000,2100000
+432,2026-03-08,92,Mouse,2.0,Mendoza,Cancelada,Accesorios,18000,36000
+433,2026-03-09,98,Monitor,5.0,Mendoza,Pendiente,Tecnología,320000,1600000
+434,2026-03-10,66,Auriculares,3.0,Rosario,Completada,Accesorios,55000,165000
+435,2026-03-11,32,Tablet,2.0,Buenos Aires,Cancelada,Tecnología,420000,840000
+436,2026-03-12,87,Auriculares,5.0,Rosario,Completada,Accesorios,55000,275000
+437,2026-03-13,63,Mouse,2.0,Mendoza,Pendiente,Accesorios,18000,36000
+438,2026-03-14,86,Mouse,4.0,Buenos Aires,Completada,Accesorios,18000,72000
+439,2026-03-15,51,Mouse,1.0,Mendoza,Pendiente,Accesorios,18000,18000
+440,2026-03-16,25,Escritorio,2.0,Buenos Aires,Pendiente,Muebles,175000,350000
+441,2026-03-17,58,Escritorio,1.0,Córdoba,Pendiente,Muebles,175000,175000
+442,2026-03-18,63,Teclado,5.0,Mendoza,Pendiente,Accesorios,35000,175000
+443,2026-03-19,62,Teclado,1.0,Mendoza,Completada,Accesorios,35000,35000
+444,2026-03-20,22,Mouse,2.0,Rosario,Completada,Accesorios,18000,36000
+445,2026-03-21,58,Monitor,4.0,Mendoza,Completada,Tecnología,320000,1280000
+446,2026-03-22,58,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+447,2026-03-23,86,Escritorio,2.0,Córdoba,Completada,Muebles,175000,350000
+448,2026-03-24,49,Monitor,5.0,Mendoza,Completada,Tecnología,320000,1600000
+449,2026-03-25,52,Silla,3.0,Córdoba,Cancelada,Muebles,210000,630000
+450,2026-03-26,42,Escritorio,1.0,Córdoba,Completada,Muebles,175000,175000
+451,2026-03-27,70,Escritorio,3.0,Córdoba,Pendiente,Muebles,175000,525000
+452,2026-03-28,15,Teclado,2.0,Córdoba,Completada,Accesorios,35000,70000
+453,2026-03-29,54,Notebook,4.0,Buenos Aires,Pendiente,Tecnología,850000,3400000
+454,2026-03-30,60,Notebook,5.0,Rosario,Cancelada,Tecnología,850000,4250000
+455,2026-03-31,97,Tablet,1.0,Buenos Aires,Completada,Tecnología,420000,420000
+456,2026-04-01,8,Auriculares,5.0,Mendoza,Completada,Accesorios,55000,275000
+457,2026-04-02,53,Auriculares,2.0,Buenos Aires,Pendiente,Accesorios,55000,110000
+458,2026-04-03,60,Auriculares,5.0,Buenos Aires,Completada,Accesorios,55000,275000
+459,2026-04-04,5,Auriculares,1.0,Mendoza,Completada,Accesorios,55000,55000
+460,2026-04-05,68,Silla,2.0,Mendoza,Completada,Muebles,210000,420000
+461,2026-04-06,6,Silla,5.0,Mendoza,Completada,Muebles,210000,1050000
+462,2026-04-07,96,Escritorio,4.0,Buenos Aires,Completada,Muebles,175000,700000
+463,2026-04-08,94,Mouse,2.0,Buenos Aires,Completada,Accesorios,18000,36000
+464,2026-04-09,47,Teclado,2.0,Mendoza,Completada,Accesorios,35000,70000
+465,2026-04-10,99,Teclado,4.0,Rosario,Completada,Accesorios,35000,140000
+466,2026-04-11,55,Auriculares,3.0,Rosario,Cancelada,Accesorios,55000,165000
+467,2026-04-12,40,Escritorio,1.0,Córdoba,Completada,Muebles,175000,175000
+468,2026-04-13,52,Tablet,3.0,Mendoza,Cancelada,Tecnología,420000,1260000
+469,2026-04-14,16,Monitor,5.0,Córdoba,Completada,Tecnología,320000,1600000
+470,2026-04-15,13,Mouse,4.0,Rosario,Completada,Accesorios,18000,72000
+471,2026-04-16,30,Escritorio,3.0,Córdoba,Completada,Muebles,175000,525000
+472,2026-04-17,19,Mouse,2.0,Mendoza,Completada,Accesorios,18000,36000
+473,2026-04-18,17,Mouse,5.0,Mendoza,Completada,Accesorios,18000,90000
+474,2026-04-19,63,Mouse,5.0,Mendoza,Completada,Accesorios,18000,90000
+475,2026-04-20,19,Escritorio,3.0,Buenos Aires,Completada,Muebles,175000,525000
+476,2026-04-21,92,Auriculares,3.0,Córdoba,Completada,Accesorios,55000,165000
+477,2026-04-22,58,Teclado,4.0,Rosario,Completada,Accesorios,35000,140000
+478,2026-04-23,55,Teclado,1.0,Rosario,Completada,Accesorios,35000,35000
+479,2026-04-24,90,Auriculares,3.0,Rosario,Completada,Accesorios,55000,165000
+480,2026-04-25,90,Mouse,3.0,Buenos Aires,Pendiente,Accesorios,18000,54000
+481,2026-04-26,62,Monitor,2.0,Buenos Aires,Completada,Tecnología,320000,640000
+482,2026-04-27,23,Notebook,5.0,Mendoza,Completada,Tecnología,850000,4250000
+483,2026-04-28,9,Escritorio,1.0,Rosario,Cancelada,Muebles,175000,175000
+484,2026-04-29,12,Notebook,2.0,Buenos Aires,Completada,Tecnología,850000,1700000
+485,2026-04-30,1,Tablet,4.0,Mendoza,Completada,Tecnología,420000,1680000
+486,2026-05-01,58,Auriculares,4.0,Rosario,Cancelada,Accesorios,55000,220000
+487,2026-05-02,1,Monitor,3.0,Córdoba,Completada,Tecnología,320000,960000
+488,2026-05-03,34,Escritorio,3.0,Mendoza,Completada,Muebles,175000,525000
+489,2026-05-04,96,Auriculares,4.0,Buenos Aires,Completada,Accesorios,55000,220000
+490,2026-05-05,48,Mouse,3.0,Buenos Aires,Completada,Accesorios,18000,54000
+491,2026-05-06,89,Teclado,1.0,Mendoza,Completada,Accesorios,35000,35000
+492,2026-05-07,1,Notebook,3.0,Mendoza,Completada,Tecnología,850000,2550000
+493,2026-05-08,16,Silla,5.0,Buenos Aires,Completada,Muebles,210000,1050000
+494,2026-05-09,61,Silla,3.0,Córdoba,Completada,Muebles,210000,630000
+495,2026-05-10,64,Monitor,2.0,Rosario,Cancelada,Tecnología,320000,640000
+496,2026-05-11,63,Mouse,1.0,Córdoba,Pendiente,Accesorios,18000,18000
+497,2026-05-12,69,Tablet,2.0,Mendoza,Completada,Tecnología,420000,840000
+498,2026-05-13,22,Notebook,2.0,Córdoba,Completada,Tecnología,850000,1700000
+499,2026-05-14,93,Mouse,5.0,Buenos Aires,Completada,Accesorios,18000,90000
+500,2026-05-15,67,Notebook,1.0,Mendoza,Completada,Tecnología,850000,850000
+6,2025-01-06,21,Escritorio,2.0,Buenos Aires,Cancelada,Muebles,175000,350000
+11,2025-01-11,88,Silla,3.0,,Pendiente,Muebles,210000,630000
+16,2025-01-16,53,Escritorio,1.0,Rosario,Cancelada,Muebles,175000,175000
