@@ -1,4 +1,6 @@
 
+import sqlite3
+
 from src.extraccion import extraer_datos
 from src.transformacion import transformar_datos
 from src.carga import cargar_datos
@@ -25,11 +27,28 @@ def ejecutar_pipeline():
         return
 
     # 3. Carga
-    cargar_datos(datos_limpios, RUTA_DB)
+    insertados = cargar_datos(datos_limpios, RUTA_DB)
+
+    # 4. Verificación de persistencia
+    try:
+        conexion = sqlite3.connect(RUTA_DB)
+
+        total = conexion.execute(
+            "SELECT COUNT(*) FROM ventas_limpias"
+        ).fetchone()[0]
+
+        conexion.close()
+
+        print("Registros nuevos insertados:", insertados)
+        print("Total de registros almacenados:", total)
+
+    except sqlite3.Error as error:
+        print("Error al verificar la persistencia:", error)
 
     print("PROCESO ETL FINALIZADO")
 
 
 if __name__ == "__main__":
     ejecutar_pipeline()
+
     
